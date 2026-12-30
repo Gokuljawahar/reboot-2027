@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090c0d">
+    <meta name="description" content="A small boot sequence for everything 2026 taught you. Reboot into 2027.">
+    <title>Reboot 2027</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro-panel" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> PERSONAL SYSTEM LOG / 2026 → 2027</p>
+        <h1 id="page-title">Reboot <span>2027</span></h1>
+        <p class="intro-copy">Every version leaves something behind. Pick the moments that made up your 2026, then watch the system come back online.</p>
+
+        <form id="moments-form" novalidate>
+          <div class="section-heading">
+            <div>
+              <h2>Your 2026 moments</h2>
+              <p>5–8 short entries. Keep the ones that stayed with you.</p>
+            </div>
+            <span id="moment-count" class="count-pill" aria-live="polite">0 / 8</span>
+          </div>
+
+          <div id="moment-list" class="moment-list"></div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button id="add-moment" class="button button-quiet" type="button">
+              <span aria-hidden="true">＋</span> Add a moment
+            </button>
+            <div class="primary-actions">
+              <button id="try-example" class="button button-secondary" type="button">Try an example</button>
+              <button class="button button-primary" type="submit">Start the reboot <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </form>
+
+        <p class="privacy-note"><span aria-hidden="true">↳</span> Stays in this tab. Nothing is sent or saved.</p>
+      </section>
+      <footer class="page-footer">
+        <span>NO ACCOUNT · NO TRACKING · JUST YOU</span>
+        <span>BUILD 2027.01</span>
+      </footer>
+    </main>
+
+    <section id="play-screen" class="play-screen" aria-label="2026 boot log" hidden>
+      <div class="play-toolbar">
+        <p class="play-label"><span class="live-dot" aria-hidden="true"></span> REBOOT SEQUENCE</p>
+        <div class="toolbar-actions">
+          <button id="replay-button" class="button button-toolbar" type="button">Replay</button>
+          <button id="edit-button" class="button button-toolbar" type="button">Edit</button>
+          <button id="save-image-button" class="button button-toolbar button-save" type="button">Save as image <span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+      <div id="terminal" class="terminal" tabindex="-1">
+        <div class="terminal-topline">
+          <span>REBOOT JOURNAL</span>
+          <span>ARCHIVE / 2026</span>
+        </div>
+        <div id="log-output" class="log-output" role="log" aria-live="off" aria-relevant="additions"></div>
+        <div id="welcome" class="welcome" hidden aria-live="polite">
+          <span class="welcome-cursor" aria-hidden="true">▌</span>
+          <span>Welcome to 2027.</span>
+        </div>
+      </div>
+      <p id="play-message" class="play-message" role="status" aria-live="polite"></p>
+      <div id="blank-beat" class="blank-beat" hidden aria-hidden="true"></div>
+    </section>
+  </body>
+</html>
